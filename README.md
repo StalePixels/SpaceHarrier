@@ -2,6 +2,18 @@
 
 A mod of the Spectrum game Space Harrier for the ZX Spectrum Next. It plays the original's fifteen stages from your own tape file, with a new engine: 256-colour pictures painted over the original's, hardware sprites at every size, a shaded floor, and a new picture on every frame. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
+<img src="docs/screenshots/dragon.png" width="256" height="192" alt="The two-headed dragon over the green squares of stage 3"> <img src="docs/screenshots/ride.png" width="256" height="192" alt="The ride on the dragon in the bonus stage"> <img src="docs/screenshots/title.png" width="256" height="192" alt="The menu, with the logo over the moving floor">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Space Harrier Enhancer](https://spun.nextbestnetwork.com/catalogue/z02qxy). On a Next with SPUN:
+
+```
+.spun get z02qxy
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/z02qxy/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/space_harrier](https://www.stalepixels.com/dev/spooge/space_harrier/).
+
 ## What you need
 
 - A ZX Spectrum Next with 2 MB of RAM.
