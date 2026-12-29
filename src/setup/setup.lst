@@ -1,0 +1,6 @@
+things.c
+asset_things_b_msk.asm
+asset_things_nxp.asm
+ground.c
+../../lib/gitinit2gameshit/src/palette/sp_pal_9bit_set.c
+../../lib/gitinit2gameshit/src/palette/sp_rgb333_to_9bit.c

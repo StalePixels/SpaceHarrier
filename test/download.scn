@@ -1,0 +1,7 @@
+# No tape on the card: the program gets it from the server by itself.
+put $GAME_NEX /harrier/SpaceHarrier.nex
+autostart CD "/harrier"
+autostart .nexload SpaceHarrier.nex
+live cdn.nextbestnetwork.com
+seconds 75
+snap 14 20 30 45 60 74

@@ -1,0 +1,11 @@
+# The start-up: it finds and checks the tape, and shows the loading screen.
+# test/start.sh runs it and compares Layer 2 with the painted picture.
+put $GAME_NEX /harrier/SpaceHarrier.nex
+# A put line cannot have the space of the tape's name, so MOVE gives it.
+put $GAME_TAPE /harrier/tape.tzx
+autostart CD "/harrier"
+autostart MOVE "tape.tzx" TO "Space Harrier.tzx"
+autostart .nexload SpaceHarrier.nex
+no-network
+seconds 16
+layer2 14 start

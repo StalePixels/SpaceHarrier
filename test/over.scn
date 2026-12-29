@@ -1,0 +1,22 @@
+# The end of a game: the score goes in the table, with three letters.
+# Run with STATE_POKE="lives 0 0; score 4 1".
+put $GAME_NEX /harrier/SpaceHarrier.nex
+# A put line cannot have the space of the tape's name, so MOVE gives it.
+put $GAME_TAPE /harrier/tape.tzx
+autostart CD "/harrier"
+autostart MOVE "tape.tzx" TO "Space Harrier.tzx"
+autostart .nexload SpaceHarrier.nex
+no-network
+mame -nothrottle
+seconds 60
+keytiming 0.3 0.2 0.2
+key 24 s
+# the player is hit at about 31, falls, and the game is over at about 33.
+# 0 is right, M is fire
+key 42 0
+key 43 0
+key 44 m
+key 45 0
+key 46 m
+key 47 m
+snap 34 38 41 44.8 48 53

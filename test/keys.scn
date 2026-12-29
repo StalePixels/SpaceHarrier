@@ -1,0 +1,23 @@
+# Somebody plays: left, right, up, down, fire and pause in the first stage.
+put $GAME_NEX /harrier/SpaceHarrier.nex
+# A put line cannot have the space of the tape's name, so MOVE gives it.
+put $GAME_TAPE /harrier/tape.tzx
+autostart CD "/harrier"
+autostart MOVE "tape.tzx" TO "Space Harrier.tzx"
+autostart .nexload SpaceHarrier.nex
+no-network
+mame -nothrottle
+seconds 46
+keytiming 0.8 0.1 0.2
+key 24 s
+# 9 left, 0 right, 2 up, w down, m fire
+key 26 9
+key 28 0
+key 30 2
+key 32 w
+key 34 mmm
+# " is SYMBOL SHIFT and P: it pauses, and goes on
+key 38 "
+key 41 "
+key 43 mm
+snap 26.6 28.6 30.6 34.4 35.4 44

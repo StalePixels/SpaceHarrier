@@ -1,0 +1,29 @@
+# The menu: K for left in place of 9, then the joystick menu, then a game.
+put $GAME_NEX /harrier/SpaceHarrier.nex
+# A put line cannot have the space of the tape's name, so MOVE gives it.
+put $GAME_TAPE /harrier/tape.tzx
+autostart CD "/harrier"
+autostart MOVE "tape.tzx" TO "Space Harrier.tzx"
+autostart .nexload SpaceHarrier.nex
+no-network
+mame -nothrottle
+seconds 62
+keytiming 0.3 0.3 0.4
+key 20 r
+# pause, fire, down, up, right, left
+key 22 p
+key 24 m
+key 26 a
+key 28 q
+key 30 l
+key 32 k
+key 37 j
+key 39 2
+key 41 {ENTER}
+key 43 j
+key 45 1
+key 47 {ENTER}
+key 49 s
+key 52 kkkk
+key 56 llll
+snap 35 40 46 51 54 60
